@@ -16420,7 +16420,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "中国人民解放军",
     "pinyin": "Zhong1 guo2 Ren2 min2 Jie3 fang4 jun1",
-    "english": "Chinese People's Liberation Army (PLA)"
+    "english": "People's Liberation Army (PLA), the unified armed forces of the People's Republic of China"
   },
   {
     "chinese": "中国人民解放军海军",
@@ -16660,7 +16660,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "中国政法大学",
     "pinyin": "Zhong1 guo2 Zheng4 fa3 Da4 xue2",
-    "english": "China University of Political Science and Law, Beijing, with undergraduate campus at Changping 昌平[Chang1 ping2], and graduate campus in Haidian district 海淀區|海淀区[Hai3 dian4 Qu1]"
+    "english": "China University of Political Science and Law, located in Beijing"
   },
   {
     "chinese": "中国教育和科研计算机网",
@@ -17055,7 +17055,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "中场",
     "pinyin": "zhong1 chang3",
-    "english": "middle period of a tripartite provincial exam (in former times)"
+    "english": "(historical) middle period of a tripartite provincial exam"
   },
   {
     "chinese": "中压管",
@@ -18245,7 +18245,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "中美文化研究中心",
     "pinyin": "Zhong1 Mei3 Wen2 hua4 Yan2 jiu1 Zhong1 xin1",
-    "english": "the Hopkins-Nanjing Center, located in Nanjing, est. 1986 (formally, the Johns Hopkins University - Nanjing University Center for Chinese and American Studies)"
+    "english": "the Hopkins-Nanjing Center, located in Nanjing, est. 1986 (formally, the Johns Hopkins University – Nanjing University Center for Chinese and American Studies)"
   },
   {
     "chinese": "中美洲",
@@ -20350,7 +20350,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "之乎者也",
     "pinyin": "zhi1 hu1 zhe3 ye3",
-    "english": "lit. 之[zhi1], 乎[hu1], 者[zhe3] and 也[ye3] (four grammatical particles of Classical Chinese) (idiom); fig. archaic expressions"
+    "english": "lit. 之[zhi1], 乎[hu1], 者[zhe3] and 也[ye3] (four grammatical particles of Classical Chinese) (idiom)"
   },
   {
     "chinese": "之内",
@@ -21720,7 +21720,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "乳液",
     "pinyin": "ru3 ye4",
-    "english": "(skin) cream; lotion; emulsion"
+    "english": "lotion"
   },
   {
     "chinese": "乳清",
@@ -24058,6 +24058,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "english": "(slang) fool"
   },
   {
+    "chinese": "二踢脚",
+    "pinyin": "er4 ti1 jiao3",
+    "english": "double-bang firecracker (which explodes once on the ground and then a second time in the air after being propelled upward)"
+  },
+  {
     "chinese": "二轮",
     "pinyin": "er4 lun2",
     "english": "second round (of a match or election)"
@@ -26025,7 +26030,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "亚洲足球联合会",
     "pinyin": "Ya4 zhou1 Zu2 qiu2 Lian2 he2 hui4",
-    "english": "Asian Football Confederation"
+    "english": "Asian Football Confederation (AFC), the governing body of football (soccer) in Asia"
   },
   {
     "chinese": "亚洲开发银行",
@@ -27250,7 +27255,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "交通车",
     "pinyin": "jiao1 tong1 che1",
-    "english": "shuttle bus"
+    "english": "shuttle bus (typically provided for employees or students by a company or school)"
   },
   {
     "chinese": "交通运输部",
@@ -31460,7 +31465,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "代数曲线",
     "pinyin": "dai4 shu4 qu1 xian4",
-    "english": "algebraic curve"
+    "english": "(math.) algebraic curve"
   },
   {
     "chinese": "代数曲面",
@@ -31505,7 +31510,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "代替者",
     "pinyin": "dai4 ti4 zhe3",
-    "english": "substitute"
+    "english": "a substitute; a replacement"
   },
   {
     "chinese": "代步",
@@ -32340,7 +32345,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "以为",
     "pinyin": "yi3 wei2",
-    "english": "to think (i.e. to take it to be true that ...) (Usually there is an implication that the notion is mistaken – except when expressing one's own current opinion.)"
+    "english": "to think; to believe (often with the implication that the belief is mistaken – unless referring to one's own current belief)"
   },
   {
     "chinese": "以牙还牙",
@@ -33420,7 +33425,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "伊利亚特",
     "pinyin": "Yi1 li4 ya4 te4",
-    "english": "Homer's Iliad"
+    "english": "the \"Iliad\", Homer's epic poem about the Trojan War"
   },
   {
     "chinese": "伊利埃斯库",
@@ -33919,13 +33924,13 @@ export const cedictDictionary: DictionaryEntry[] = [
   },
   {
     "chinese": "伍奢",
-    "pinyin": "Wu3 she1",
-    "english": "Wu She (-522 BC), powerful minister of Chu and father of Wu Zixu 伍子胥"
+    "pinyin": "Wu3 She1",
+    "english": "Wu She (-522 BC), father of Wu Zixu 伍子胥[Wu3 Zi3xu1], official of the state of Chu, executed after being falsely accused by King Ping of Chu"
   },
   {
     "chinese": "伍子胥",
     "pinyin": "Wu3 Zi3 xu1",
-    "english": "Wu Zixu (-484 BC), powerful politician, famous as destitute refugee begging in the town of Wu"
+    "english": "Wu Zixu (-484 BC), Chu-born strategist for Wu. After the King of Chu executed his family, he fled to Wu and masterminded Wu's invasion of Chu (506 BC), destroying its capital in a campaign that doubled as personal vengeance."
   },
   {
     "chinese": "伍家岗",
@@ -34790,7 +34795,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "伴星",
     "pinyin": "ban4 xing1",
-    "english": "companion (star)"
+    "english": "(astronomy) companion star"
   },
   {
     "chinese": "伴有",
@@ -35180,7 +35185,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "伽马",
     "pinyin": "ga1 ma3",
-    "english": "(loanword) gamma (Greek letter Γγ)"
+    "english": "(loanword) gamma (Greek letter Γ, γ)"
   },
   {
     "chinese": "伽马射线",
@@ -35690,7 +35695,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "低热",
     "pinyin": "di1 re4",
-    "english": "a low fever (up to 38°C)"
+    "english": "low-grade fever (37.3–38°C)"
   },
   {
     "chinese": "低烧",
@@ -37205,7 +37210,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "作画",
     "pinyin": "zuo4 hua4",
-    "english": "to paint"
+    "english": "to draw; to paint; to create artwork"
   },
   {
     "chinese": "作痛",
@@ -44130,7 +44135,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "倦",
     "pinyin": "juan4",
-    "english": "tired"
+    "english": "tired; weary; fatigued"
   },
   {
     "chinese": "倦容",
@@ -45790,7 +45795,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "做满月",
     "pinyin": "zuo4 man3 yue4",
-    "english": "to celebrate a child reaching the age of one month"
+    "english": "to celebrate a baby's one-month milestone (often with a banquet or gathering of family and friends)"
   },
   {
     "chinese": "做为",
@@ -48675,7 +48680,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "传讯",
     "pinyin": "chuan2 xun4",
-    "english": "to summon (a witness)"
+    "english": "(law) to summon (a witness); to subpoena; to arraign (an offender)"
   },
   {
     "chinese": "传记",
@@ -54410,7 +54415,17 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "兖",
     "pinyin": "yan3",
-    "english": "used in 兗州|兖州[Yan3zhou1]"
+    "english": "used in 兗州|兖州[Yan3zhou1] (the name of a place in Shandong)"
+  },
+  {
+    "chinese": "兖州",
+    "pinyin": "Yan3 zhou1",
+    "english": "see 兗州區|兖州区[Yan3zhou1 Qu1]"
+  },
+  {
+    "chinese": "兖州区",
+    "pinyin": "Yan3 zhou1 Qu1",
+    "english": "Yanzhou, a district of 濟寧市|济宁市[Ji3ning2 Shi4], Shandong"
   },
   {
     "chinese": "兘",
@@ -59769,8 +59784,8 @@ export const cedictDictionary: DictionaryEntry[] = [
   },
   {
     "chinese": "六方会谈",
-    "pinyin": "liu4 fang1 hui4 tan2",
-    "english": "six-sided talks (on North Korea)"
+    "pinyin": "Liu4 fang1 Hui4 tan2",
+    "english": "Six-Party Talks (2003-2007) on North Korea's nuclear program, involving China, the US, North Korea, South Korea, Japan and Russia"
   },
   {
     "chinese": "六日战争",
@@ -64235,7 +64250,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "凡士林",
     "pinyin": "fan2 shi4 lin2",
-    "english": "vaseline (loanword)"
+    "english": "(loanword) vaseline"
   },
   {
     "chinese": "凡士通",
@@ -64275,7 +64290,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "凡尔丁",
     "pinyin": "fan2 er3 ding1",
-    "english": "valitin (plain wool fabric) (loanword)"
+    "english": "a type of plain-woven woolen fabric that is thin, stiff and smooth"
   },
   {
     "chinese": "凡尔赛",
@@ -64300,7 +64315,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "凡立水",
     "pinyin": "fan2 li4 shui3",
-    "english": "varnish (loanword)"
+    "english": "(loanword) varnish"
   },
   {
     "chinese": "凡赛斯",
@@ -67025,7 +67040,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "分时",
     "pinyin": "fen1 shi2",
-    "english": "time-sharing"
+    "english": "time-sharing (shared use, e.g. of a holiday home)"
   },
   {
     "chinese": "分时多工",
@@ -67138,9 +67153,9 @@ export const cedictDictionary: DictionaryEntry[] = [
     "english": "(telephone) extension"
   },
   {
-    "chinese": "分蘖",
+    "chinese": "分櫱",
     "pinyin": "fen1 nie4",
-    "english": "tiller (stem at the base of grass plants)"
+    "english": "variant of 分蘖[fen1nie4]"
   },
   {
     "chinese": "分权",
@@ -67175,7 +67190,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "分母",
     "pinyin": "fen1 mu3",
-    "english": "denominator of a fraction"
+    "english": "(math.) denominator of a fraction"
   },
   {
     "chinese": "分毫",
@@ -67411,6 +67426,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "chinese": "分色镜头",
     "pinyin": "fen1 se4 jing4 tou2",
     "english": "process lens (working by color separation)"
+  },
+  {
+    "chinese": "分蘖",
+    "pinyin": "fen1 nie4",
+    "english": "to tiller; to produce secondary shoots (in cereal crops)"
   },
   {
     "chinese": "分号",
@@ -68693,6 +68713,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "english": "to tabulate; to list"
   },
   {
+    "chinese": "列装",
+    "pinyin": "lie4 zhuang1",
+    "english": "(of new weapons or equipment) to enter service (with a military unit); to be commissioned"
+  },
+  {
     "chinese": "列车",
     "pinyin": "lie4 che1",
     "english": "(railway) train"
@@ -68761,6 +68786,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "chinese": "初来乍到",
     "pinyin": "chu1 lai2 zha4 dao4",
     "english": "to be a newcomer"
+  },
+  {
+    "chinese": "初具规模",
+    "pinyin": "chu1 ju4 gui1 mo2",
+    "english": "(of a project, organization etc) to have begun to take shape"
   },
   {
     "chinese": "初冬",
@@ -69630,7 +69660,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "利多卡因",
     "pinyin": "li4 duo1 ka3 yin1",
-    "english": "lidocaine (loanword)"
+    "english": "(loanword) lidocaine"
   },
   {
     "chinese": "利奈唑胺",
@@ -69890,7 +69920,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "利维坦",
     "pinyin": "li4 wei2 tan3",
-    "english": "leviathan (loanword)"
+    "english": "(loanword) leviathan"
   },
   {
     "chinese": "利兹",
@@ -71230,7 +71260,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "剌",
     "pinyin": "la2",
-    "english": "variant of 拉[la2] (Note: 剌[la2] was the character used prior to simplification and remains the standard in Taiwan, while in mainland China, 拉[la2] has replaced 剌[la2])"
+    "english": "variant of 拉[la2] (Note: 剌 was the character used prior to simplification and remains the standard in Taiwan, while in mainland China, 拉 has replaced 剌)"
   },
   {
     "chinese": "剌",
@@ -74745,7 +74775,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "力比多",
     "pinyin": "li4 bi3 duo1",
-    "english": "libido (loanword)"
+    "english": "(loanword) libido"
   },
   {
     "chinese": "力气",
@@ -75285,7 +75315,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "加哩",
     "pinyin": "jia1 li3",
-    "english": "curry (loanword)"
+    "english": "(loanword) curry"
   },
   {
     "chinese": "加固",
@@ -75635,7 +75665,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "加沃特",
     "pinyin": "jia1 wo4 te4",
-    "english": "gavotte, French dance popular in 18th century (loanword)"
+    "english": "(loanword) gavotte, French dance popular in 18th century"
   },
   {
     "chinese": "加沙",
@@ -75715,7 +75745,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "加减乘除",
     "pinyin": "jia1 jian3 cheng2 chu2",
-    "english": "addition, subtraction, multiplication and division: the four basic operations of arithmetic"
+    "english": "(idiom) addition, subtraction, multiplication and division: the four basic operations of arithmetic"
   },
   {
     "chinese": "加减号",
@@ -75950,12 +75980,12 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "加农",
     "pinyin": "jia1 nong2",
-    "english": "cannon (loanword)"
+    "english": "(loanword) cannon"
   },
   {
     "chinese": "加农炮",
     "pinyin": "jia1 nong2 pao4",
-    "english": "cannon (loanword)"
+    "english": "(loanword) cannon"
   },
   {
     "chinese": "加速",
@@ -80651,6 +80681,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "chinese": "北川羌族自治县",
     "pinyin": "Bei3 chuan1 Qiang1 zu2 Zi4 zhi4 xian4",
     "english": "Beichuan Qiang Autonomous County in Mianyang 綿陽市|绵阳市[Mian2yang2 Shi4], Sichuan"
+  },
+  {
+    "chinese": "北市",
+    "pinyin": "Bei3 Shi4",
+    "english": "(Tw) Taipei (abbr. for 臺北市|台北市[Tai2bei3 Shi4])"
   },
   {
     "chinese": "北布拉班特",
@@ -87688,6 +87723,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "english": "danger lurks on every side (idiom)"
   },
   {
+    "chinese": "危机感",
+    "pinyin": "wei1 ji1 gan3",
+    "english": "sense of crisis; acute awareness of looming danger or instability (often actively cultivated to spur preparedness or action)"
+  },
+  {
     "chinese": "危殆",
     "pinyin": "wei1 dai4",
     "english": "grave danger"
@@ -94460,7 +94500,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "只有",
     "pinyin": "zhi3 you3",
-    "english": "only have ..."
+    "english": "only have ...; there is only ..."
   },
   {
     "chinese": "只欠东风",
@@ -102239,8 +102279,8 @@ export const cedictDictionary: DictionaryEntry[] = [
   },
   {
     "chinese": "吴市吹箫",
-    "pinyin": "Wu2 shi4 chui1 xiao1",
-    "english": "to beg while playing the xiao 簫|箫[xiao1] (mouth organ)"
+    "pinyin": "wu2 shi4 chui1 xiao1",
+    "english": "(idiom) to beg on the streets; to fall into utter destitution (allusion to Wu Zixu's 伍子胥[Wu3 Zi3xu1] exile and humiliation as described in Sima Qian's \"Records of the Grand Historian\" 史記|史记[Shi3ji4])"
   },
   {
     "chinese": "吴广",
@@ -102985,12 +103025,12 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "吹箫",
     "pinyin": "chui1 xiao1",
-    "english": "to play the xiao 簫|箫[xiao1] (mouth organ)"
+    "english": "to play the xiao 簫|箫[xiao1], a vertical bamboo flute"
   },
   {
     "chinese": "吹箫乞食",
     "pinyin": "chui1 xiao1 qi3 shi2",
-    "english": "to beg while playing the xiao 簫|箫[xiao1] (mouth organ)"
+    "english": "see 吳市吹簫|吴市吹箫[wu2shi4-chui1xiao1]"
   },
   {
     "chinese": "吹糠见米",
@@ -103010,7 +103050,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "吹叶机",
     "pinyin": "chui1 ye4 ji1",
-    "english": "leaf blower (machine)"
+    "english": "leaf blower"
   },
   {
     "chinese": "吹号",
@@ -103021,6 +103061,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "chinese": "吹袭",
     "pinyin": "chui1 xi2",
     "english": "(of wind) to blow fiercely; (of a storm) to strike"
+  },
+  {
+    "chinese": "吹风",
+    "pinyin": "chui1 feng1",
+    "english": "to let the wind blow on oneself; to be exposed to the wind; to air out (a room); to blow air (e.g. to dry one's hair)"
   },
   {
     "chinese": "吹风机",
@@ -103551,6 +103596,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "chinese": "告罄",
     "pinyin": "gao4 qing4",
     "english": "to run out"
+  },
+  {
+    "chinese": "告老还乡",
+    "pinyin": "gao4 lao3 huan2 xiang1",
+    "english": "(idiom) to retire from official service due to old age and return to one's hometown"
   },
   {
     "chinese": "告解",
@@ -104283,6 +104333,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "english": "used in 呱呱[gu1gu1]"
   },
   {
+    "chinese": "呱",
+    "pinyin": "gua1",
+    "english": "used in 呱呱[gua1gua1]"
+  },
+  {
     "chinese": "呱呱",
     "pinyin": "gu1 gu1",
     "english": "(onom.) the crying of a baby"
@@ -104290,7 +104345,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "呱呱",
     "pinyin": "gua1 gua1",
-    "english": "(onom.) sound of frogs, ducks etc"
+    "english": "(onom.) sound made by frogs, ducks etc"
   },
   {
     "chinese": "呱呱叫",
@@ -107445,7 +107500,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "哈棒",
     "pinyin": "ha1 bang4",
-    "english": "(slang) (Tw) to give a blowjob"
+    "english": "(Tw) (slang) to give a blowjob"
   },
   {
     "chinese": "哈欠",
@@ -108595,7 +108650,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "唇彩",
     "pinyin": "chun2 cai3",
-    "english": "lip gloss"
+    "english": "lip gloss; lip color gloss"
   },
   {
     "chinese": "唇枪舌剑",
@@ -108641,6 +108696,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "chinese": "唇读",
     "pinyin": "chun2 du2",
     "english": "to lip-read"
+  },
+  {
+    "chinese": "唇釉",
+    "pinyin": "chun2 you4",
+    "english": "(cosmetics) liquid lipstick (typically with a glossier, lacquer-like finish compared to Western liquid lipsticks, though matte formulas also exist)"
   },
   {
     "chinese": "唇音",
@@ -111010,7 +111070,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "啷当",
     "pinyin": "lang1 dang1",
-    "english": "(of age) more or less; or so"
+    "english": "(dialect) (of age) more or less; or so"
   },
   {
     "chinese": "啺",
@@ -112020,7 +112080,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "喜怒哀乐",
     "pinyin": "xi3 nu4 ai1 le4",
-    "english": "four types of human emotions, namely: happiness 歡喜|欢喜[huan1 xi3], anger 憤怒|愤怒[fen4 nu4], sorrow 悲哀[bei1 ai1] and joy 快樂|快乐[kuai4 le4]"
+    "english": "lit. happiness, anger, sorrow, and joy (idiom)"
   },
   {
     "chinese": "喜怒无常",
@@ -112640,7 +112700,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "丧魂失魄",
     "pinyin": "sang4 hun2 shi1 po4",
-    "english": "out of one's senses; shaken to the core; dazed"
+    "english": "(idiom) out of one's senses; shaken to the core; dazed"
   },
   {
     "chinese": "丧魂落魄",
@@ -114844,8 +114904,18 @@ export const cedictDictionary: DictionaryEntry[] = [
   },
   {
     "chinese": "嘎",
+    "pinyin": "ga1",
+    "english": "(onom.) short but loud sound"
+  },
+  {
+    "chinese": "嘎",
     "pinyin": "ga2",
     "english": "cackling sound"
+  },
+  {
+    "chinese": "嘎",
+    "pinyin": "ga3",
+    "english": "(dialect) ill-tempered; ornery"
   },
   {
     "chinese": "嘎了",
@@ -115105,7 +115175,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "嘦",
     "pinyin": "jiao4",
-    "english": "if only"
+    "english": "(dialect) contracted form of 只要[zhi3yao4]"
   },
   {
     "chinese": "嘧",
@@ -119330,7 +119400,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "因材施教",
     "pinyin": "yin1 cai2 shi1 jiao4",
-    "english": "(idiom) to teach in line with the student's ability"
+    "english": "(idiom) to teach in accordance with the student's aptitude; to tailor instruction to the individual student"
   },
   {
     "chinese": "因果",
@@ -119655,7 +119725,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "固件",
     "pinyin": "gu4 jian4",
-    "english": "firmware"
+    "english": "(computing) firmware"
   },
   {
     "chinese": "固化",
@@ -125820,7 +125890,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "坑蒙拐骗",
     "pinyin": "keng1 meng1 guai3 pian4",
-    "english": "to swindle"
+    "english": "(idiom) to swindle, scam and deceive"
   },
   {
     "chinese": "坑道",
@@ -138260,7 +138330,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "大学生",
     "pinyin": "da4 xue2 sheng1",
-    "english": "university student"
+    "english": "university student; college student"
   },
   {
     "chinese": "大学部",
@@ -142620,7 +142690,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "天府之国",
     "pinyin": "tian1 fu3 zhi1 guo2",
-    "english": "land of plenty (usu. used in reference to Sichuan)"
+    "english": "(idiom) land of plenty (usu. used in reference to Sichuan)"
   },
   {
     "chinese": "天庭",
@@ -142801,6 +142871,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "chinese": "天柱县",
     "pinyin": "Tian1 zhu4 xian4",
     "english": "Tianzhu county in Qiandongnan Miao and Dong autonomous prefecture 黔東南州|黔东南州[Qian2 dong1 nan2 zhou1], Guizhou"
+  },
+  {
+    "chinese": "天条",
+    "pinyin": "tian1 tiao2",
+    "english": "heavenly decree; divine commandment; (fig.) unbreakable taboo; absolute edict (often humorous or sarcastic)"
   },
   {
     "chinese": "天梯",
@@ -150355,7 +150430,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "妖魔鬼怪",
     "pinyin": "yao1 mo2 gui3 guai4",
-    "english": "demons and ghosts"
+    "english": "(idiom) all kinds of evil spirits or malevolent beings"
   },
   {
     "chinese": "妗",
@@ -152335,7 +152410,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "娉婷袅娜",
     "pinyin": "ping1 ting2 niao3 nuo2",
-    "english": "(idiom) (of a woman) beautiful; graceful; elegant"
+    "english": "(idiom) (of a woman) gorgeous and graceful; lithe and lovely"
   },
   {
     "chinese": "娌",
@@ -153363,6 +153438,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "english": "(bound form) to flatter"
   },
   {
+    "chinese": "媚世",
+    "pinyin": "mei4 shi4",
+    "english": "(literary) to pander to popular tastes; to conform opportunistically to prevailing trends"
+  },
+  {
     "chinese": "媚俗",
     "pinyin": "mei4 su2",
     "english": "to cater to the public's taste"
@@ -154360,7 +154440,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "嬛",
     "pinyin": "qiong2",
-    "english": "(literary) alone; solitary (variant of 惸[qiong2]) (variant of 煢|茕[qiong2])"
+    "english": "variant of 煢|茕[qiong2]"
   },
   {
     "chinese": "嬛",
@@ -156810,7 +156890,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "孬",
     "pinyin": "nao1",
-    "english": "(dialect) no good (contraction of 不[bu4] + 好[hao3])"
+    "english": "(dialect) contracted form of 不好[bu4hao3]"
   },
   {
     "chinese": "孬种",
@@ -160745,7 +160825,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "定海神针",
     "pinyin": "ding4 hai3 shen2 zhen1",
-    "english": "another name for 金箍棒[jin1 gu1 bang4]"
+    "english": "another name for 金箍棒[jin1gu1bang4], the Monkey King's golden cudgel"
   },
   {
     "chinese": "定焦镜头",
@@ -160951,6 +161031,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "chinese": "定购",
     "pinyin": "ding4 gou4",
     "english": "to order goods"
+  },
+  {
+    "chinese": "定速巡航",
+    "pinyin": "ding4 su4 xun2 hang2",
+    "english": "(automotive) cruise control"
   },
   {
     "chinese": "定远",
@@ -161380,7 +161465,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "客户",
     "pinyin": "ke4 hu4",
-    "english": "client"
+    "english": "client; customer"
   },
   {
     "chinese": "客户应用",
@@ -164526,6 +164611,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "chinese": "富源县",
     "pinyin": "Fu4 yuan2 xian4",
     "english": "Fuyuan county in Qujing 曲靖[Qu3 jing4], Yunnan"
+  },
+  {
+    "chinese": "富甲一方",
+    "pinyin": "fu4 jia3 yi1 fang1",
+    "english": "(idiom) to be the richest person (or family) in a region; to possess great wealth in one's locality"
   },
   {
     "chinese": "富矿",
@@ -171020,7 +171110,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "小心地滑",
     "pinyin": "xiao3 xin1 di4 hua2",
-    "english": "(used on signs) caution - wet floor (lit. \"be careful, the floor is slippery\")"
+    "english": "(used on signs) caution – wet floor (lit. \"be careful, the floor is slippery\")"
   },
   {
     "chinese": "小心眼",
@@ -177925,7 +178015,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "峋",
     "pinyin": "xun2",
-    "english": "ranges of hills"
+    "english": "used in 嶙峋[lin2xun2]"
   },
   {
     "chinese": "峒",
@@ -179270,7 +179360,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "崭",
     "pinyin": "chan2",
-    "english": "(literary) precipitous (variant of 巉[chan2])"
+    "english": "variant of 巉[chan2]"
   },
   {
     "chinese": "崭",
@@ -179320,7 +179410,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "岖",
     "pinyin": "qu1",
-    "english": "rugged"
+    "english": "used in 崎嶇|崎岖[qi2qu1]"
   },
   {
     "chinese": "嶋",
@@ -179870,7 +179960,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "巡弋",
     "pinyin": "xun2 yi4",
-    "english": "cruise"
+    "english": "(of military ships or aircraft) to patrol; to cruise defensively; (of aircraft) to conduct defensive sorties"
   },
   {
     "chinese": "巡捕",
@@ -179920,7 +180010,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "巡航",
     "pinyin": "xun2 hang2",
-    "english": "to cruise"
+    "english": "(military) to patrol (airspace or waters)"
   },
   {
     "chinese": "巡航导弹",
@@ -187015,7 +187105,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "平时不烧香，临时抱佛脚",
     "pinyin": "ping2 shi2 bu4 shao1 xiang1 , lin2 shi2 bao4 fo2 jiao3",
-    "english": "lit. to clasp the Buddha's feet when danger arises (idiom); fig. to profess devotion only when in trouble"
+    "english": "lit. to never burn incense when all's well, but clutch Buddha's feet in a crisis (proverb)"
   },
   {
     "chinese": "平替",
@@ -194655,7 +194745,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "张王李赵",
     "pinyin": "Zhang1 Wang2 Li3 Zhao4",
-    "english": "any Tom, Dick or Harry; anyone"
+    "english": "(idiom) any Tom, Dick or Harry; anyone"
   },
   {
     "chinese": "张皇",
@@ -198005,7 +198095,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "后厨",
     "pinyin": "hou4 chu2",
-    "english": "kitchen (of a restaurant or hotel etc); commercial kitchen"
+    "english": "the kitchen area of a restaurant"
   },
   {
     "chinese": "后影",
@@ -204700,12 +204790,12 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "怎么",
     "pinyin": "zen3 me5",
-    "english": "variant of 怎麼|怎么[zen3 me5]"
+    "english": "variant of 怎麼|怎么[zen3me5]"
   },
   {
     "chinese": "怎么了",
     "pinyin": "zen3 me5 le5",
-    "english": "variant of 怎麼了|怎么了[zen3 me5 le5]"
+    "english": "variant of 怎麼了|怎么了[zen3me5le5]"
   },
   {
     "chinese": "怏",
@@ -212878,6 +212968,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "english": "mousse (loanword)"
   },
   {
+    "chinese": "慕洋犬",
+    "pinyin": "mu4 yang2 quan3",
+    "english": "(slang) (derog.) person who uncritically admires the West, esp. Western liberal ideals, and criticizes China by those standards"
+  },
+  {
     "chinese": "慕田峪",
     "pinyin": "Mu4 tian2 yu4",
     "english": "Mutianyu, well-preserved section of the Great Wall 70km from Beijing"
@@ -213491,6 +213586,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "chinese": "慰问",
     "pinyin": "wei4 wen4",
     "english": "to express sympathy, greetings, consolation etc"
+  },
+  {
+    "chinese": "慰问金",
+    "pinyin": "wei4 wen4 jin1",
+    "english": "condolence payment; compensation given in cases of bereavement, serious injury or hardship"
   },
   {
     "chinese": "慰安妇",
@@ -224574,8 +224674,8 @@ export const cedictDictionary: DictionaryEntry[] = [
   },
   {
     "chinese": "抌",
-    "pinyin": "zhen3",
-    "english": "to bale out water, to dip"
+    "pinyin": "dan3",
+    "english": "(archaic) to strike forcefully; to stab"
   },
   {
     "chinese": "抏",
@@ -224810,7 +224910,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "抓狂",
     "pinyin": "zhua1 kuang2",
-    "english": "to blow one's top; to be driven mad; to become frantic"
+    "english": "(Tw) (coll.) to be driven crazy (with frustration, stress, anger etc); to tear one's hair out; to freak out"
   },
   {
     "chinese": "抓猴",
@@ -226315,7 +226415,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "抱佛脚",
     "pinyin": "bao4 fo2 jiao3",
-    "english": "lit. to clasp the Buddha's feet (without ever having burned incense) (idiom); fig. to profess devotion only when in trouble"
+    "english": "(fig.) to scramble to make up for a lack of preparation; to make a frantic, last-ditch effort; to cram for an exam (cf. 平時不燒香，臨時抱佛腳|平时不烧香，临时抱佛脚[ping2shi2 bu4 shao1xiang1, lin2shi2 bao4 fo2jiao3])"
   },
   {
     "chinese": "抱团",
@@ -228170,7 +228270,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "拉达克",
     "pinyin": "La1 da2 ke4",
-    "english": "Ladakh, the eastern part of Jammu and Kashmir in northwest India, adjacent to Kashmir and Tibet, know as \"Little Tibet\""
+    "english": "Ladakh, Indian-administered region in the Himalayas"
   },
   {
     "chinese": "拉那烈",
@@ -232260,7 +232360,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "按照",
     "pinyin": "an4 zhao4",
-    "english": "according to"
+    "english": "according to; in accordance with; on the basis of"
   },
   {
     "chinese": "按理",
@@ -235600,7 +235700,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "排箫",
     "pinyin": "pai2 xiao1",
-    "english": "see 簫|箫[xiao1]"
+    "english": "panpipes"
   },
   {
     "chinese": "排练",
@@ -235826,6 +235926,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "chinese": "挣扎",
     "pinyin": "zheng1 zha2",
     "english": "to struggle"
+  },
+  {
+    "chinese": "挣揣",
+    "pinyin": "zheng4 chuai4",
+    "english": "see 掙扎|挣扎[zheng1zha2]"
   },
   {
     "chinese": "挣脱",
@@ -236700,7 +236805,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "探险者",
     "pinyin": "tan4 xian3 zhe3",
-    "english": "explorer"
+    "english": "explorer; adventurer"
   },
   {
     "chinese": "探雷",
@@ -239613,6 +239718,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "english": "to estimate"
   },
   {
+    "chinese": "揣",
+    "pinyin": "chuai4",
+    "english": "used in 囊揣[nang1chuai4]"
+  },
+  {
     "chinese": "揣在怀里",
     "pinyin": "chuai1 zai4 huai2 li3",
     "english": "to tuck into one's bosom"
@@ -241765,7 +241875,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "摔断",
     "pinyin": "shuai1 duan4",
-    "english": "to fall and break"
+    "english": "to break (e.g. bones) in a fall"
   },
   {
     "chinese": "摔死",
@@ -242645,7 +242755,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "掺",
     "pinyin": "chan1",
-    "english": "to mix (variant of 攙|搀[chan1])"
+    "english": "to mix; to blend; to dilute; to adulterate"
   },
   {
     "chinese": "掺",
@@ -246538,6 +246648,16 @@ export const cedictDictionary: DictionaryEntry[] = [
     "english": "to cling to the powerful and rich (idiom); social climbing"
   },
   {
+    "chinese": "攀高枝",
+    "pinyin": "pan1 gao1 zhi1",
+    "english": "(coll.) to try to improve one's social standing by marrying or affiliating with people of higher status"
+  },
+  {
+    "chinese": "攀高枝儿",
+    "pinyin": "pan1 gao1 zhi1 r5",
+    "english": "erhua variant of 攀高枝[pan1 gao1zhi1]"
+  },
+  {
     "chinese": "攀高结贵",
     "pinyin": "pan1 gao1 jie2 gui4",
     "english": "lit. to cling to the high, connect to the rich (idiom); to try to attach oneself to the rich and powerful"
@@ -247271,6 +247391,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "chinese": "揽",
     "pinyin": "lan3",
     "english": "to monopolize; to seize"
+  },
+  {
+    "chinese": "揽收",
+    "pinyin": "lan3 shou1",
+    "english": "(of a courier) to pick up; to collect (parcels or goods for shipping)"
   },
   {
     "chinese": "揽权",
@@ -252745,7 +252870,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "敌对性",
     "pinyin": "di2 dui4 xing4",
-    "english": "hostile"
+    "english": "hostility; antagonism"
   },
   {
     "chinese": "敌后",
@@ -254758,6 +254883,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "english": "spotted fever"
   },
   {
+    "chinese": "斑痕",
+    "pinyin": "ban1 hen2",
+    "english": "stain; mark; scar; (fig.) psychological scar; stain on one's reputation"
+  },
+  {
     "chinese": "斑白",
     "pinyin": "ban1 bai2",
     "english": "grizzled"
@@ -255040,7 +255170,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "斗拱",
     "pinyin": "dou3 gong3",
-    "english": "interlocking wooden brackets between the top of a column and crossbeams used in traditional Chinese architecture"
+    "english": "dougong – an interlocking wooden bracket system between the top of a column and a crossbeam, used in traditional Chinese architecture to support overhanging roofs, composed of blocks and arms fitted together without nails"
   },
   {
     "chinese": "斗柄",
@@ -269990,7 +270120,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "最低限度",
     "pinyin": "zui4 di1 xian4 du4",
-    "english": "minimum"
+    "english": "the bare minimum; the lowest acceptable limit or standard"
   },
   {
     "chinese": "最低音",
@@ -270135,7 +270265,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "最后",
     "pinyin": "zui4 hou4",
-    "english": "final"
+    "english": "final; last; ultimate"
   },
   {
     "chinese": "最后一天",
@@ -274820,12 +274950,12 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "未卜",
     "pinyin": "wei4 bu3",
-    "english": "not foreseen"
+    "english": "(literary) not yet divined; (of outcomes) uncertain; unknowable"
   },
   {
     "chinese": "未卜先知",
     "pinyin": "wei4 bu3 xian1 zhi1",
-    "english": "predictable"
+    "english": "(idiom) to foresee the future (without divination); to know beforehand through uncanny insight"
   },
   {
     "chinese": "未及",
@@ -277380,7 +277510,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "村长",
     "pinyin": "cun1 zhang3",
-    "english": "village chief"
+    "english": "village chief; village head"
   },
   {
     "chinese": "杓",
@@ -280120,17 +280250,17 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "枓",
     "pinyin": "dou3",
-    "english": "square base for Chinese flagstaff"
+    "english": "(architecture) square wooden bearing block used to support a bracket in a dougong 斗拱[dou3gong3] bracket system"
   },
   {
     "chinese": "枓拱",
     "pinyin": "dou3 gong3",
-    "english": "variant of 斗拱[dou3 gong3]"
+    "english": "variant of 斗拱[dou3gong3]"
   },
   {
     "chinese": "枓栱",
     "pinyin": "dou3 gong3",
-    "english": "variant of 斗拱[dou3 gong3]"
+    "english": "variant of 斗拱[dou3gong3]"
   },
   {
     "chinese": "枕",
@@ -282550,7 +282680,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "柰子",
     "pinyin": "nai4 zi5",
-    "english": "Chinese pear-leaf crabapple (Malus asiatica)"
+    "english": "Chinese pearleaf crabapple (Malus asiatica)"
   },
   {
     "chinese": "柱",
@@ -286083,14 +286213,9 @@ export const cedictDictionary: DictionaryEntry[] = [
     "english": "plum"
   },
   {
-    "chinese": "梅山",
-    "pinyin": "Mei2 shan1",
-    "english": "Meishan Township in Chiayi County 嘉義縣|嘉义县[Jia1 yi4 Xian4], west Taiwan"
-  },
-  {
     "chinese": "梅山乡",
     "pinyin": "Mei2 shan1 Xiang1",
-    "english": "Meishan Township in Chiayi County 嘉義縣|嘉义县[Jia1 yi4 Xian4], west Taiwan"
+    "english": "Meishan Township in Chiayi County 嘉義縣|嘉义县[Jia1yi4 Xian4], southwest Taiwan"
   },
   {
     "chinese": "梅州",
@@ -288470,7 +288595,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "椄",
     "pinyin": "jie1",
-    "english": "to graft"
+    "english": "(archaic) to graft (a branch, bud etc)"
   },
   {
     "chinese": "椅",
@@ -294515,7 +294640,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "橡胶",
     "pinyin": "xiang4 jiao1",
-    "english": "rubber"
+    "english": "rubber; caoutchouc"
   },
   {
     "chinese": "橡胶树",
@@ -295705,7 +295830,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "槟",
     "pinyin": "bing1",
-    "english": "betel palm (Areca catechu); betel nut"
+    "english": "used in 檳榔|槟榔[bing1lang5]"
   },
   {
     "chinese": "槟城",
@@ -301940,7 +302065,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "夭",
     "pinyin": "yao1",
-    "english": "to die prematurely (variant of 夭[yao1])"
+    "english": "(bound form) to die prematurely (also pr. [yao3]) (variant of 夭[yao1])"
   },
   {
     "chinese": "殂",
@@ -306075,7 +306200,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "氓",
     "pinyin": "meng2",
-    "english": "common people"
+    "english": "(literary) common people"
   },
   {
     "chinese": "氕",
@@ -306601,6 +306726,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "chinese": "气泡膜",
     "pinyin": "qi4 pao4 mo2",
     "english": "bubble wrap"
+  },
+  {
+    "chinese": "气泡酒",
+    "pinyin": "qi4 pao4 jiu3",
+    "english": "sparkling wine"
   },
   {
     "chinese": "气泵",
@@ -309778,6 +309908,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "english": "to woo"
   },
   {
+    "chinese": "求才",
+    "pinyin": "qiu2 cai2",
+    "english": "to seek talented individuals; to recruit talent"
+  },
+  {
     "chinese": "求援",
     "pinyin": "qiu2 yuan2",
     "english": "to ask for help"
@@ -309871,6 +310006,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "chinese": "求证",
     "pinyin": "qiu2 zheng4",
     "english": "to seek proof"
+  },
+  {
+    "chinese": "求贤若渴",
+    "pinyin": "qiu2 xian2 ruo4 ke3",
+    "english": "(idiom) to eagerly seek talented people"
   },
   {
     "chinese": "求购",
@@ -311748,7 +311888,7 @@ export const cedictDictionary: DictionaryEntry[] = [
     "english": "surname Shen"
   },
   {
-    "chinese": "沈",
+    "chinese": "沉",
     "pinyin": "chen2",
     "english": "variant of 沉[chen2]"
   },
@@ -311788,6 +311928,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "english": "Shen Kuo (1031-1095), Chinese polymath, scientist and statesman of Song dynasty, author of Dream Pool Essays 夢溪筆談|梦溪笔谈[Meng4 Xi1 Bi3 tan2]"
   },
   {
+    "chinese": "沉淀",
+    "pinyin": "chen2 dian4",
+    "english": "variant of 沉澱|沉淀[chen2dian4]"
+  },
+  {
     "chinese": "沈莹",
     "pinyin": "Shen3 Ying2",
     "english": "Shen Ying of Wu, governor (268-280) of coastal province of Wu and compiler of Seaboard Geographic Gazetteer 臨海水土誌|临海水土志"
@@ -311803,9 +311948,9 @@ export const cedictDictionary: DictionaryEntry[] = [
     "english": "Shen Baozhen (1820-1879), Qing Minister of the Navy, founded Fuzhou Naval College 船政學堂|船政学堂[Chuan2 zheng4 Xue2 tang2] in 1866"
   },
   {
-    "chinese": "沈鱼落雁",
+    "chinese": "沉鱼落雁",
     "pinyin": "chen2 yu2 luo4 yan4",
-    "english": "variant of 沉魚落雁|沉鱼落雁[chen2 yu2 luo4 yan4]"
+    "english": "variant of 沉魚落雁|沉鱼落雁[chen2yu2-luo4yan4]"
   },
   {
     "chinese": "沉",
@@ -315313,6 +315458,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "english": "fuck (loanword)"
   },
   {
+    "chinese": "法克鱿",
+    "pinyin": "fa3 ke4 you2",
+    "english": "(Internet slang) (loanword) fuck you"
+  },
+  {
     "chinese": "法儿",
     "pinyin": "fa3 r5",
     "english": "way"
@@ -317981,6 +318131,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "chinese": "泳姿",
     "pinyin": "yong3 zi1",
     "english": "swimming style; swimming stroke"
+  },
+  {
+    "chinese": "泳将",
+    "pinyin": "yong3 jiang4",
+    "english": "champion swimmer; swimming star"
   },
   {
     "chinese": "泳帽",
@@ -325315,7 +325470,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "淀",
     "pinyin": "dian4",
-    "english": "shallow lake"
+    "english": "(bound form) shallow lake (usu. in place names)"
   },
   {
     "chinese": "淂",
@@ -325670,7 +325825,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "淘",
     "pinyin": "tao2",
-    "english": "to wash"
+    "english": "to wash (rice, sand etc in water to remove impurities)"
   },
   {
     "chinese": "淘客",
@@ -333005,7 +333160,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "滑倒",
     "pinyin": "hua2 dao3",
-    "english": "to slip (lose one's footing)"
+    "english": "to slip and fall; to lose one's footing and fall"
   },
   {
     "chinese": "滑冰",
@@ -333180,7 +333335,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "滑落",
     "pinyin": "hua2 luo4",
-    "english": "to slide"
+    "english": "to slip and fall; to slide down; to roll down"
   },
   {
     "chinese": "滑盖手机",
@@ -333450,7 +333605,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "滞",
     "pinyin": "zhi4",
-    "english": "sluggish"
+    "english": "(bound form) sluggish; stagnant"
   },
   {
     "chinese": "滞塞",
@@ -334300,7 +334455,12 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "满月",
     "pinyin": "man3 yue4",
-    "english": "full moon"
+    "english": "(of a baby) to reach one month of age"
+  },
+  {
+    "chinese": "满月酒",
+    "pinyin": "man3 yue4 jiu3",
+    "english": "banquet to celebrate a baby reaching one month of age"
   },
   {
     "chinese": "满有谱",
@@ -351593,6 +351753,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "english": "soft; mushy"
   },
   {
+    "chinese": "烂人",
+    "pinyin": "lan4 ren2",
+    "english": "(coll.) scumbag; lowlife; asshole"
+  },
+  {
     "chinese": "烂俗",
     "pinyin": "lan4 su2",
     "english": "clichéd"
@@ -358030,7 +358195,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "呆",
     "pinyin": "dai1",
-    "english": "stupid (variant of 呆[dai1])"
+    "english": "foolish; stupid (variant of 呆[dai1])"
   },
   {
     "chinese": "狱",
@@ -360675,7 +360840,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "玍",
     "pinyin": "ga3",
-    "english": "bad temper"
+    "english": "variant of 嘎[ga3]"
   },
   {
     "chinese": "玎",
@@ -365395,7 +365560,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "瓜达尔卡纳尔岛战役",
     "pinyin": "Gua1 da2 er3 ka3 na4 er3 Dao3 Zhan4 yi4",
-    "english": "Battle of Guadalcanal (August 1942 - February 1943), a pivotal campaign in the Pacific Theater of World War II"
+    "english": "Battle of Guadalcanal (August 1942 – February 1943), a pivotal campaign in the Pacific Theater of World War II"
   },
   {
     "chinese": "瓜达尔港",
@@ -367030,7 +367195,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "生态",
     "pinyin": "sheng1 tai4",
-    "english": "ecology"
+    "english": "ecology (the study of interactions between organisms and their environment)"
   },
   {
     "chinese": "生态友好型",
@@ -367080,7 +367245,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "生态系",
     "pinyin": "sheng1 tai4 xi4",
-    "english": "ecosystem"
+    "english": "(Tw) ecosystem"
   },
   {
     "chinese": "生态系统",
@@ -368840,7 +369005,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "甭",
     "pinyin": "beng2",
-    "english": "(contraction of 不用[bu4yong4]) need not; please don't"
+    "english": "contracted form of 不用[bu4yong4]"
   },
   {
     "chinese": "甭",
@@ -370475,7 +370640,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "留一手",
     "pinyin": "liu2 yi1 shou3",
-    "english": "to hold back a trick"
+    "english": "to deliberately withhold essential knowledge or skills as strategic insurance (typically to maintain leverage, avoid being replaced, or preserve authority in hierarchical relationships)"
   },
   {
     "chinese": "留下",
@@ -375835,7 +376000,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "登入",
     "pinyin": "deng1 ru4",
-    "english": "to log in (to a computer)"
+    "english": "(computing) to log in"
   },
   {
     "chinese": "登出",
@@ -384585,7 +384750,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "相交",
     "pinyin": "xiang1 jiao1",
-    "english": "to cross over (e.g. traffic)"
+    "english": "(of roads, lines etc) to intersect"
   },
   {
     "chinese": "相交数",
@@ -385225,7 +385390,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "相角",
     "pinyin": "xiang4 jiao3",
-    "english": "phase angle"
+    "english": "photo corner (used to mount a photo in an album)"
   },
   {
     "chinese": "相认",
@@ -388690,7 +388855,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "瞌",
     "pinyin": "ke1",
-    "english": "to doze off"
+    "english": "used in 瞌睡[ke1shui4]"
   },
   {
     "chinese": "瞌睡",
@@ -399700,7 +399865,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "礼义廉耻",
     "pinyin": "li3 yi4 lian2 chi3",
-    "english": "sense of propriety, justice, integrity and honor (i.e. the four social bonds, 四維|四维[si4 wei2])"
+    "english": "(idiom) propriety, justice, integrity and a sense of shame (i.e. the four social bonds, 四維|四维[si4wei2])"
   },
   {
     "chinese": "礼花",
@@ -410760,7 +410925,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "筸",
     "pinyin": "gan1",
-    "english": "used in 鎮筸|镇筸[Zhen4gan1], the former name of Fenghuang Ancient Town 鳳凰古城|凤凰古城[Feng4huang2 Gu3cheng2] in Hunan"
+    "english": "used in 鎮筸|镇筸[Zhen4gan1]"
   },
   {
     "chinese": "箂",
@@ -412180,7 +412345,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "笃",
     "pinyin": "du3",
-    "english": "serious (illness)"
+    "english": "(bound form) sincere; genuine"
   },
   {
     "chinese": "笃信",
@@ -412410,7 +412575,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "纂",
     "pinyin": "zuan3",
-    "english": "(literary) to compile (variant of 纂[zuan3])"
+    "english": "(literary) to compile; to edit (variant of 纂[zuan3])"
   },
   {
     "chinese": "篼",
@@ -412970,7 +413135,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "箫",
     "pinyin": "xiao1",
-    "english": "xiao, a Chinese musical instrument of ancient times, similar to panpipes"
+    "english": "xiao, a vertical bamboo flute"
   },
   {
     "chinese": "簬",
@@ -413045,12 +413210,12 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "签入",
     "pinyin": "qian1 ru4",
-    "english": "to log on"
+    "english": "(computing) to check in (i.e. to submit code to a central repository)"
   },
   {
     "chinese": "签出",
     "pinyin": "qian1 chu1",
-    "english": "to log off"
+    "english": "to sign out (of a physical location or attendance register)"
   },
   {
     "chinese": "签到",
@@ -413110,7 +413275,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "签收",
     "pinyin": "qian1 shou1",
-    "english": "to sign for the acceptance of sth (e.g. a delivery etc)"
+    "english": "to sign to acknowledge receipt of sth (e.g. a delivery or document)"
   },
   {
     "chinese": "签派室",
@@ -423603,6 +423768,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "english": "traditional Chinese musical instruments"
   },
   {
+    "chinese": "丝竹管弦",
+    "pinyin": "si1 zhu2 guan3 xian2",
+    "english": "lit. string and wind instruments (idiom)"
+  },
+  {
     "chinese": "丝米",
     "pinyin": "si1 mi3",
     "english": "decimillimeter; 0.0001 meters"
@@ -430691,6 +430861,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "chinese": "续假",
     "pinyin": "xu4 jia4",
     "english": "extended leave"
+  },
+  {
+    "chinese": "续命",
+    "pinyin": "xu4 ming4",
+    "english": "to prolong life; to extend one's lifespan; (fig.) to enable sth to keep going; to give sth a new lease on life"
   },
   {
     "chinese": "续增",
@@ -441850,7 +442025,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "声望",
     "pinyin": "sheng1 wang4",
-    "english": "popularity"
+    "english": "reputation; prestige; public esteem"
   },
   {
     "chinese": "声东击西",
@@ -451500,7 +451675,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "临时抱佛脚",
     "pinyin": "lin2 shi2 bao4 fo2 jiao3",
-    "english": "lit. to clasp the Buddha's feet when danger arises (idiom); fig. to profess devotion only when in trouble"
+    "english": "(idiom) see 抱佛腳|抱佛脚[bao4 fo2jiao3]"
   },
   {
     "chinese": "临时政府",
@@ -451985,12 +452160,12 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "自上而下",
     "pinyin": "zi4 shang4 er2 xia4",
-    "english": "top-down"
+    "english": "(idiom) from top to bottom; top-down"
   },
   {
     "chinese": "自下而上",
     "pinyin": "zi4 xia4 er2 shang4",
-    "english": "bottom-up"
+    "english": "(idiom) from bottom to top; from the grass roots up; bottom-up"
   },
   {
     "chinese": "自不待言",
@@ -452010,12 +452185,12 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "自主",
     "pinyin": "zi4 zhu3",
-    "english": "independent"
+    "english": "to act independently; to be autonomous; to be in control of one's own affairs"
   },
   {
     "chinese": "自主权",
     "pinyin": "zi4 zhu3 quan2",
-    "english": "ability to make one's own decisions"
+    "english": "the power to act independently; autonomy; the right of self-determination"
   },
   {
     "chinese": "自主神经系统",
@@ -456393,9 +456568,14 @@ export const cedictDictionary: DictionaryEntry[] = [
     "english": "dormitory roommate"
   },
   {
+    "chinese": "舍妹",
+    "pinyin": "she4 mei4",
+    "english": "(humble) my younger sister"
+  },
+  {
     "chinese": "舍弟",
     "pinyin": "she4 di4",
-    "english": "my younger brother (humble term)"
+    "english": "(humble) my younger brother"
   },
   {
     "chinese": "舎",
@@ -456550,7 +456730,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "舒芙蕾",
     "pinyin": "shu1 fu2 lei3",
-    "english": "soufflé (loanword)"
+    "english": "(loanword) soufflé"
   },
   {
     "chinese": "舒兰",
@@ -457175,7 +457355,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "航舰",
     "pinyin": "hang2 jian4",
-    "english": "aircraft carrier (abbr. for 航空母艦|航空母舰[hang2kong1 mu3jian4])"
+    "english": "(Tw) aircraft carrier (abbr. for 航空母艦|航空母舰[hang2kong1 mu3jian4])"
   },
   {
     "chinese": "航行",
@@ -458220,7 +458400,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "色丁",
     "pinyin": "se4 ding1",
-    "english": "satin (textile) (loanword)"
+    "english": "(loanword) satin (textile)"
   },
   {
     "chinese": "色令智昏",
@@ -458325,7 +458505,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "色拉",
     "pinyin": "se4 la1",
-    "english": "salad (loanword)"
+    "english": "(loanword) salad"
   },
   {
     "chinese": "色拉寺",
@@ -458688,9 +458868,9 @@ export const cedictDictionary: DictionaryEntry[] = [
     "english": "Edmonton, capital of Alberta, Canada"
   },
   {
-    "chinese": "艾扑西龙",
-    "pinyin": "ai4 pu1 xi1 long2",
-    "english": "epsilon (Greek letter Εε)"
+    "chinese": "艾普西隆",
+    "pinyin": "ai4 pu3 xi1 long2",
+    "english": "epsilon (Greek letter Ε, ε)"
   },
   {
     "chinese": "艾曼塔",
@@ -458740,12 +458920,12 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "艾滋",
     "pinyin": "ai4 zi1",
-    "english": "AIDS (loanword)"
+    "english": "(loanword) AIDS"
   },
   {
     "chinese": "艾滋病",
     "pinyin": "ai4 zi1 bing4",
-    "english": "AIDS (loanword)"
+    "english": "(loanword) AIDS"
   },
   {
     "chinese": "艾滋病毒",
@@ -458805,7 +458985,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "艾瑞巴蒂",
     "pinyin": "ai4 rui4 ba1 di4",
-    "english": "(Internet slang) everybody (loanword)"
+    "english": "(Internet slang) (loanword) everybody"
   },
   {
     "chinese": "艾玛纽埃尔",
@@ -459060,7 +459240,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "芒果",
     "pinyin": "mang2 guo3",
-    "english": "mango (loanword)"
+    "english": "(loanword) mango"
   },
   {
     "chinese": "芒果汁",
@@ -459150,7 +459330,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "芝士",
     "pinyin": "zhi1 shi4",
-    "english": "cheese (loanword)"
+    "english": "(loanword) cheese"
   },
   {
     "chinese": "芝士蛋糕",
@@ -459420,7 +459600,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "芬太尼",
     "pinyin": "fen1 tai4 ni2",
-    "english": "fentanyl (loanword)"
+    "english": "(loanword) fentanyl"
   },
   {
     "chinese": "芬尼",
@@ -460285,7 +460465,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "花红",
     "pinyin": "hua1 hong2",
-    "english": "flowers on red silk (a traditional gift to celebrate weddings etc)"
+    "english": "Chinese pearleaf crabapple (Malus asiatica)"
   },
   {
     "chinese": "花红柳绿",
@@ -463150,7 +463330,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "兹",
     "pinyin": "zi1",
-    "english": "now"
+    "english": "(literary) this"
   },
   {
     "chinese": "兹事体大",
@@ -464425,7 +464605,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "豆",
     "pinyin": "dou4",
-    "english": "legume; pulse; bean; pea (variant of 豆[dou4])"
+    "english": "legume; pulse; bean; pea (CL:顆|颗[ke1],粒[li4]) (variant of 豆[dou4])"
   },
   {
     "chinese": "荵",
@@ -466380,7 +466560,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "华尔兹",
     "pinyin": "hua2 er3 zi1",
-    "english": "waltz (dance) (loanword)"
+    "english": "(loanword) waltz (dance)"
   },
   {
     "chinese": "华尔街",
@@ -466980,7 +467160,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "莱姆",
     "pinyin": "lai2 mu3",
-    "english": "lime (loanword)"
+    "english": "(loanword) lime"
   },
   {
     "chinese": "莱姆病",
@@ -468830,7 +469010,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "叶序",
     "pinyin": "ye4 xu4",
-    "english": "leaf arrangement"
+    "english": "(botany) phyllotaxy; leaf arrangement"
   },
   {
     "chinese": "叶挺",
@@ -470135,7 +470315,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "蒙太奇",
     "pinyin": "meng2 tai4 qi2",
-    "english": "montage (film) (loanword)"
+    "english": "(loanword) (film) montage"
   },
   {
     "chinese": "蒙娜丽莎",
@@ -472920,7 +473100,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "蕾丝边",
     "pinyin": "lei3 si1 bian1",
-    "english": "lesbian (slang) (loanword)"
+    "english": "(slang) (loanword) lesbian"
   },
   {
     "chinese": "萱",
@@ -473535,7 +473715,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "萨克斯风",
     "pinyin": "sa4 ke4 si1 feng1",
-    "english": "saxophone (loanword)"
+    "english": "(loanword) saxophone"
   },
   {
     "chinese": "萨克森",
@@ -473680,7 +473860,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "萨拉米",
     "pinyin": "sa4 la1 mi3",
-    "english": "salami (loanword)"
+    "english": "(loanword) salami"
   },
   {
     "chinese": "萨摩",
@@ -473740,7 +473920,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "萨满",
     "pinyin": "sa4 man3",
-    "english": "shaman (loanword)"
+    "english": "(loanword) shaman"
   },
   {
     "chinese": "萨满教",
@@ -474791,6 +474971,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "chinese": "藏独",
     "pinyin": "Zang4 Du2",
     "english": "Tibetan Independence (movement)"
+  },
+  {
+    "chinese": "藏私",
+    "pinyin": "cang2 si1",
+    "english": "(Tw) to withhold (knowledge, resources etc) out of reluctance to share"
   },
   {
     "chinese": "藏红花",
@@ -476965,7 +477150,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "虎列拉",
     "pinyin": "hu3 lie4 la1",
-    "english": "cholera (loanword)"
+    "english": "(loanword) cholera"
   },
   {
     "chinese": "虎口",
@@ -477055,7 +477240,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "虎烈拉",
     "pinyin": "hu3 lie4 la1",
-    "english": "cholera (loanword)"
+    "english": "(loanword) cholera"
   },
   {
     "chinese": "虎爪派",
@@ -484868,6 +485053,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "english": "to burst"
   },
   {
+    "chinese": "冲塔",
+    "pinyin": "chong1 ta3",
+    "english": "(gaming, esp. MOBA) to recklessly enter the attack range of an enemy tower – a stationary defense structure that automatically fires on intruders – typically resulting in death"
+  },
+  {
     "chinese": "冲压",
     "pinyin": "chong4 ya1",
     "english": "to stamp; to press (sheet metal)"
@@ -485415,7 +485605,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "表土",
     "pinyin": "biao3 tu3",
-    "english": "surface soil"
+    "english": "topsoil"
   },
   {
     "chinese": "表报",
@@ -492110,7 +492300,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "规模",
     "pinyin": "gui1 mo2",
-    "english": "scale"
+    "english": "scale; scope; extent"
   },
   {
     "chinese": "规模经济",
@@ -492530,7 +492720,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "视频点播",
     "pinyin": "shi4 pin2 dian3 bo1",
-    "english": "video on demand"
+    "english": "video on demand (VOD)"
   },
   {
     "chinese": "覗",
@@ -497855,7 +498045,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "试错",
     "pinyin": "shi4 cuo4",
-    "english": "trial and error (abbr. for 嘗試錯誤法|尝试错误法[chang2 shi4 cuo4 wu4 fa3])"
+    "english": "trial and error (abbr. for 嘗試錯誤法|尝试错误法[chang2shi4-cuo4wu4fa3])"
   },
   {
     "chinese": "试镜",
@@ -500080,12 +500270,12 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "说文",
     "pinyin": "Shuo1 wen2",
-    "english": "see 說文解字|说文解字[Shuo1 wen2 Jie3 zi4]"
+    "english": "see 說文解字|说文解字[Shuo1wen2 Jie3zi4]"
   },
   {
     "chinese": "说文解字",
     "pinyin": "Shuo1 wen2 Jie3 zi4",
-    "english": "Shuowen Jiezi, the original Han dynasty Chinese character dictionary with 10,516 entries, authored by Xu Shen 許慎|许慎[Xu3 Shen4] in 2nd century"
+    "english": "Shuowen Jiezi, the earliest systematic Chinese character dictionary, compiled by Xu Shen 許慎|许慎[Xu3 Shen4] in the Eastern Han dynasty (2nd century), containing 10,516 entries"
   },
   {
     "chinese": "说文解字注",
@@ -504705,7 +504895,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "护卫舰",
     "pinyin": "hu4 wei4 jian4",
-    "english": "corvette"
+    "english": "escort vessel; frigate; corvette"
   },
   {
     "chinese": "护贝",
@@ -507490,7 +507680,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "貌",
     "pinyin": "mao4",
-    "english": "appearance"
+    "english": "(bound form) appearance; looks; outward form"
   },
   {
     "chinese": "貌似",
@@ -510980,7 +511170,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "资安",
     "pinyin": "zi1 an1",
-    "english": "(Tw) information security (abbr. for 資訊安全|资讯安全[zi1 xun4 an1 quan2])"
+    "english": "(Tw) information security (abbr. for 資訊安全|资讯安全[zi1xun4 an1quan2])"
   },
   {
     "chinese": "资工",
@@ -511375,7 +511565,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "贼",
     "pinyin": "zei2",
-    "english": "thief"
+    "english": "thief; robber"
   },
   {
     "chinese": "贼亮",
@@ -516900,7 +517090,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "趋时",
     "pinyin": "qu1 shi2",
-    "english": "to follow fashion"
+    "english": "(literary) to follow current trends; to conform to the fashion of the times"
   },
   {
     "chinese": "趋炎附势",
@@ -517075,7 +517265,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "足球",
     "pinyin": "zu2 qiu2",
-    "english": "soccer ball"
+    "english": "soccer; football"
   },
   {
     "chinese": "足球协会",
@@ -521613,9 +521803,19 @@ export const cedictDictionary: DictionaryEntry[] = [
     "english": "rail station"
   },
   {
+    "chinese": "车筐",
+    "pinyin": "che1 kuang1",
+    "english": "bicycle basket"
+  },
+  {
     "chinese": "车箱",
     "pinyin": "che1 xiang1",
     "english": "variant of 車廂|车厢[che1 xiang1]"
+  },
+  {
+    "chinese": "车篮",
+    "pinyin": "che1 lan2",
+    "english": "bicycle basket"
   },
   {
     "chinese": "车籍",
@@ -521730,7 +521930,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "车辕",
     "pinyin": "che1 yuan2",
-    "english": "shaft (pulling a cart)"
+    "english": "shaft of a traditional animal-drawn vehicle (cart, carriage, wagon etc), connecting the harness to the vehicle body"
   },
   {
     "chinese": "车辙",
@@ -524925,7 +525125,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "辕",
     "pinyin": "yuan2",
-    "english": "shafts of cart"
+    "english": "shaft of a cart or carriage"
   },
   {
     "chinese": "辘",
@@ -526356,6 +526556,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "chinese": "辣子",
     "pinyin": "la4 zi5",
     "english": "cayenne pepper"
+  },
+  {
+    "chinese": "辣子鸡",
+    "pinyin": "la4 zi5 ji1",
+    "english": "laziji, spicy dish of chicken cubes stir-fried with chili peppers"
   },
   {
     "chinese": "辣彼",
@@ -529355,7 +529560,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "退休金",
     "pinyin": "tui4 xiu1 jin1",
-    "english": "retirement pay"
+    "english": "retirement pension; pension payments received after retirement"
   },
   {
     "chinese": "退休金双轨制",
@@ -531073,9 +531278,9 @@ export const cedictDictionary: DictionaryEntry[] = [
     "english": "such a small amount of (money, time etc)"
   },
   {
-    "chinese": "这麽",
+    "chinese": "这么",
     "pinyin": "zhe4 me5",
-    "english": "variant of 這麼|这么[zhe4 me5]"
+    "english": "variant of 這麼|这么[zhe4me5]"
   },
   {
     "chinese": "通",
@@ -535485,12 +535690,12 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "过敏",
     "pinyin": "guo4 min3",
-    "english": "oversensitive"
+    "english": "(medicine) allergic; hypersensitive"
   },
   {
     "chinese": "过敏原",
     "pinyin": "guo4 min3 yuan2",
-    "english": "allergen"
+    "english": "allergen; anaphylactogen"
   },
   {
     "chinese": "过敏反应",
@@ -536206,6 +536411,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "chinese": "道德沦丧",
     "pinyin": "dao4 de2 lun2 sang4",
     "english": "moral bankruptcy"
+  },
+  {
+    "chinese": "道德绑架",
+    "pinyin": "dao4 de2 bang3 jia4",
+    "english": "to coerce by invoking moral obligations (duty, sacrifice, reciprocation etc); to lay a guilt trip on sb"
   },
   {
     "chinese": "道德经",
@@ -540920,7 +541130,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "郄",
     "pinyin": "Xi4",
-    "english": "surname Xi (variant of 郤[Xi4])"
+    "english": "variant of 郤[Xi4]"
   },
   {
     "chinese": "郅",
@@ -541110,7 +541320,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "郞",
     "pinyin": "Lang2",
-    "english": "surname Lang (variant of 郎[Lang2])"
+    "english": "variant of 郎[Lang2]"
   },
   {
     "chinese": "郞",
@@ -542145,7 +542355,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "乡郊",
     "pinyin": "xiang1 jiao1",
-    "english": "rural"
+    "english": "(HK) rural area on the outskirts of a town or city; rural-urban fringe"
   },
   {
     "chinese": "乡邻",
@@ -542540,7 +542750,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "郑",
     "pinyin": "Zheng4",
-    "english": "the name of a state in the Zhou dynasty in the vicinity of present-day Xinzheng 新鄭|新郑[Xin1zheng4], a county-level city in Henan"
+    "english": "Zheng, a Zhou-dynasty state in the vicinity of present-day Xinzheng 新鄭|新郑[Xin1zheng4], a county-level city in Henan"
   },
   {
     "chinese": "郑",
@@ -545825,7 +546035,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "释除",
     "pinyin": "shi4 chu2",
-    "english": "to dispel (doubts)"
+    "english": "(formal) to dispel (doubts); to allay (concerns)"
   },
   {
     "chinese": "里",
@@ -549135,7 +549345,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "金针菇",
     "pinyin": "jin1 zhen1 gu1",
-    "english": "enoki mushroom (Flammulina velutipes), used in cuisines of Japan, Korea and China, cultivated to be long, thin and white"
+    "english": "enoki mushroom (Flammulina velutipes), used in cuisines of Japan, Korea and China, cultivated to be long, thin and white (abbr. to 金菇[jin1gu1])"
   },
   {
     "chinese": "金针菜",
@@ -554856,6 +555066,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "chinese": "镇痛药",
     "pinyin": "zhen4 tong4 yao4",
     "english": "analgesic"
+  },
+  {
+    "chinese": "镇筸",
+    "pinyin": "Zhen4 gan1",
+    "english": "former name of Fenghuang Ancient Town 鳳凰古城|凤凰古城[Feng4huang2 Gu3cheng2] in Hunan"
   },
   {
     "chinese": "镇纸",
@@ -562448,6 +562663,11 @@ export const cedictDictionary: DictionaryEntry[] = [
     "english": "to make a name for oneself"
   },
   {
+    "chinese": "闯卡",
+    "pinyin": "chuang3 ka3",
+    "english": "to force one's way through a checkpoint (without authorization or stopping)"
+  },
+  {
     "chinese": "闯王",
     "pinyin": "Chuang3 Wang2",
     "english": "Chuangwang or Roaming King, adopted name of late Ming peasant rebel leader Li Zicheng 李自成 (1605-1645)"
@@ -564675,7 +564895,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "阿房宫",
     "pinyin": "E1 pang2 Gong1",
-    "english": "Epang Palace, palace complex in western Xi'an built by Qin Shihuang 秦始皇[Qin2 Shi3 huang2]"
+    "english": "Epang Palace, palace complex in western Xi'an built by Qin Shihuang 秦始皇[Qin2 Shi3huang2]"
   },
   {
     "chinese": "阿扁",
@@ -565375,7 +565595,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "阿特拉斯",
     "pinyin": "A1 te4 la1 si1",
-    "english": "Atlas (Titan in Greek mythology)"
+    "english": "Atlas, a Titan in Greek mythology"
   },
   {
     "chinese": "阿特兰蒂斯",
@@ -577010,7 +577230,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "电子环保亭",
     "pinyin": "dian4 zi3 huan2 bao3 ting2",
-    "english": "\"electrical junk center\", site for reprocessing of old electrical and electronic equipment"
+    "english": "electrical junk depot, site for reprocessing of old electrical and electronic equipment"
   },
   {
     "chinese": "电子盘",
@@ -583295,7 +583515,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "韦应物",
     "pinyin": "Wei2 Ying4 wu4",
-    "english": "Wei Yingwu (c. 737 - c. 792), Tang dynasty poet"
+    "english": "Wei Yingwu (c. 737 – c. 792), Tang dynasty poet"
   },
   {
     "chinese": "韦斯卡",
@@ -594170,7 +594390,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "香烟",
     "pinyin": "xiang1 yan1",
-    "english": "cigarette (variant of 香煙|香烟[xiang1yan1])"
+    "english": "cigarette (CL:支[zhi1],條|条[tiao2],根[gen1],包[bao1],盒[he2]) (variant of 香煙|香烟[xiang1yan1])"
   },
   {
     "chinese": "香叶",
@@ -604485,7 +604705,12 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "鱿",
     "pinyin": "you2",
-    "english": "cuttlefish"
+    "english": "(bound form) squid"
+  },
+  {
+    "chinese": "鱿钓",
+    "pinyin": "you2 diao4",
+    "english": "squid fishing (typically using lights at night to attract them)"
   },
   {
     "chinese": "鱿鱼",
@@ -605400,7 +605625,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "鳏寡孤独",
     "pinyin": "guan1 gua3 gu1 du2",
-    "english": "lit. widowers, widows, orphans and the childless"
+    "english": "lit. widowers, widows, orphans and the childless (idiom)"
   },
   {
     "chinese": "鳏居",
@@ -607713,7 +607938,7 @@ export const cedictDictionary: DictionaryEntry[] = [
     "english": "quail-like bird"
   },
   {
-    "chinese": "鷄",
+    "chinese": "鸡",
     "pinyin": "ji1",
     "english": "variant of 雞|鸡[ji1]"
   },
@@ -615310,7 +615535,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "鼻烟",
     "pinyin": "bi2 yan1",
-    "english": "snuff"
+    "english": "snuff (powdered tobacco for sniffing)"
   },
   {
     "chinese": "鼻烟壶",
@@ -615785,7 +616010,7 @@ export const cedictDictionary: DictionaryEntry[] = [
   {
     "chinese": "斋戒",
     "pinyin": "zhai1 jie4",
-    "english": "to fast"
+    "english": "to observe a religious fast; to abstain from food or certain activities before a ritual"
   },
   {
     "chinese": "斋戒节",
@@ -616163,9 +616388,9 @@ export const cedictDictionary: DictionaryEntry[] = [
     "english": "used in 齱齵|𱌶𱌹[zou1yu2]"
   },
   {
-    "chinese": "齱齵",
+    "chinese": "𱌶𱌹",
     "pinyin": "zou1 yu2",
-    "english": "uneven teeth"
+    "english": "(archaic) uneven teeth; buckteeth"
   },
   {
     "chinese": "龋",
